@@ -13,12 +13,19 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: MM
-email:
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+title: Nihal Kanbargi
+email:kanbargin@ornl.gov
+description: I’m a materials scientist at Oak Ridge National Laboratory. I study how
+polymer chemistry, interfaces, and processing shape the performance of
+sustainable polymers and functional composites.
+
+**Lignin-based polymers** — Connecting lignin chemistry and molecular
+  dynamics to the mechanical properties of polymer blends.
+- **Composite interphases** — Engineering fiber–matrix interfaces to
+  improve load transfer in carbon fiber composites.
+- **Phase-change materials** — Matching the thermal response of
+  encapsulated materials to cooling needs in data centers.
+  
 twitter_username: username
 github_username: username
 minimal_mistakes_skin: default
